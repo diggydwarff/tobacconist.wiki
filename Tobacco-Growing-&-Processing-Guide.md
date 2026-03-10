@@ -1,12 +1,16 @@
 # Tobacconist Mod – Tobacco Growing Guide
 
-This guide explains how to grow, cure, and process each tobacco variety to achieve the best possible quality. The system rewards correct biome choice, proper curing, and careful handling.
+This guide explains how to **grow, cure, and process tobacco leaves** to achieve the best possible quality. The system rewards correct biome choice, proper curing, and careful handling.
+
+This guide covers **growing, curing, cutting, and product crafting**.
+
+*(Fermentation and barrel aging are covered in a separate guide.)*
 
 ---
 
 # Understanding Tobacco Quality
 
-Tobacco quality ranges from **0–100** internally but is grouped into tiers:
+Tobacco quality ranges from **0–100 internally** and is grouped into tiers for display.
 
 | Tier | Internal Quality |
 |-----|-----|
@@ -19,18 +23,24 @@ Tobacco quality ranges from **0–100** internally but is grouped into tiers:
 
 Perfect tobacco is **rare** and requires excellent growing conditions and careful curing.
 
+Most tobacco will realistically fall between **55–85 quality** before fermentation or aging.
+
 ---
 
 # Factors That Affect Quality
 
 ## Biome
-Each tobacco variety prefers specific climates. Growing outside the preferred biome reduces growth quality.
+
+Each tobacco variety prefers specific climates.  
+Growing outside the preferred biome reduces **growth quality**.
 
 ## Interruptions
+
 If curing is interrupted (rain, darkness, etc.), quality drops.
 
 ## Mixed Curing
-Mixing curing types (sun/fire/air) reduces quality.
+
+Mixing curing types reduces quality.
 
 | Mix Ratio | Penalty |
 |-----|-----|
@@ -40,7 +50,8 @@ Mixing curing types (sun/fire/air) reduces quality.
 | <50% | -12 quality |
 
 ## Correct Curing Method
-Each tobacco has a traditional curing method that produces the best results.
+
+Each tobacco variety has a traditional curing method that produces the best results.
 
 ---
 
@@ -55,7 +66,9 @@ Each tobacco has a traditional curing method that produces the best results.
 - **Badlands**
 
 ### Ideal Conditions
-- Very hot, dry environments
+- Very hot
+- Very dry
+- Strong sunlight
 
 ### Best Cure
 **Sun-Cured**
@@ -78,7 +91,8 @@ Dokha thrives in extreme heat and dry climates.
 - **Warm temperate regions**
 
 ### Ideal Conditions
-- Warm but not extreme heat
+- Warm climates
+- Good sunlight
 
 ### Best Cure
 **Flue-Cured**
@@ -101,6 +115,7 @@ Dokha thrives in extreme heat and dry climates.
 
 ### Ideal Conditions
 - Moderate climates
+- Stable temperatures
 
 ### Best Cure
 **Air-Cured**
@@ -119,13 +134,14 @@ Dokha thrives in extreme heat and dry climates.
 - **Dry plains**
 
 ### Ideal Conditions
-- Warm with strong sunlight
+- Warm climates
+- Strong sunlight
 
 ### Best Cure
 **Sun-Cured**
 
 ### Growing Tips
-- Small-leaf tobacco prefers hot sunlight
+- Small-leaf tobacco prefers strong sunlight
 - Avoid excessive moisture
 
 ---
@@ -138,13 +154,14 @@ Dokha thrives in extreme heat and dry climates.
 
 ### Ideal Conditions
 - Partial shade
+- Cooler environments
 
 ### Best Cure
 **Air-Cured**
 
 ### Growing Tips
 - Grow under tree canopy or shade structures
-- Avoid full sun exposure
+- Avoid direct full sunlight
 
 ---
 
@@ -155,6 +172,7 @@ Dokha thrives in extreme heat and dry climates.
 
 ### Ideal Conditions
 - Very tolerant
+- Adapts to many climates
 
 ### Best Cure
 **Air-Cured**
@@ -169,6 +187,8 @@ Dokha thrives in extreme heat and dry climates.
 
 After curing, tobacco leaves must be cut using a **Chaveta** tool.
 
+Different cut styles produce tobacco suited for different products.
+
 | Cut Type | How To Craft | Best Use |
 |-----|-----|-----|
 | Ribbon | Chaveta left of leaf | Cigarettes |
@@ -176,11 +196,13 @@ After curing, tobacco leaves must be cut using a **Chaveta** tool.
 | Rough | Chaveta right of leaf | Shisha |
 | Flake | Chaveta below leaf | Cigars |
 
+Using the correct cut improves final product quality.
+
 ---
 
 # Product Quality
 
-When crafting tobacco products, the final item receives a **Quality rating (0–10)**.
+When crafting tobacco products, the final item receives a **Quality rating from 0–10**.
 
 Even perfect tobacco cannot reach **10/10** without the correct cut.
 
@@ -190,7 +212,7 @@ Even perfect tobacco cannot reach **10/10** without the correct cut.
 | Cigar | Flake |
 | Shisha | Rough |
 
-Using the wrong cut reduces the final product quality.
+Using the wrong cut reduces final product quality.
 
 ---
 
@@ -207,6 +229,16 @@ Using the wrong cut reduces the final product quality.
 
 Result: **10/10 cigarettes possible**
 
+*(Further improvement can come from fermentation and aging.)*
+
+---
+
+# Spoiled Tobacco
+
+If tobacco is **overheated during fermentation** or **aged for extremely long periods**, it may spoil.
+
+Spoiled tobacco becomes **Spoiled Tobacco**, which cannot be processed further but can still be composted.
+
 ---
 
 # Quick Reference
@@ -215,7 +247,7 @@ Result: **10/10 cigarettes possible**
 |-----|-----|-----|
 | Dokha | Desert | Sun |
 | Virginia | Plains | Flue |
-| Burley | Forest/Plains | Air |
+| Burley | Forest / Plains | Air |
 | Oriental | Savanna | Sun |
 | Shade | Forest | Air |
 | Wild | Any | Air |
@@ -226,5 +258,9 @@ Result: **10/10 cigarettes possible**
 
 - Avoid curing method switching
 - Keep curing uninterrupted
+- Grow tobacco in its preferred biome
 - Use the correct cut for each product
 - Perfect tobacco requires near-perfect conditions
+- Fermentation and aging can further improve quality
+
+---
