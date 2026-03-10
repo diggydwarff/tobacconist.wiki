@@ -140,3 +140,55 @@ Aging progresses in **in-game days**.
 | Cellared | 365+ days |
 
 The barrel displays age like:
+Warmth: 0 | Humidity: 2 | Barrel Humidity: 41
+Age: 0y 18d (Light Aged)
+
+
+Key values to watch:
+
+| Value | Meaning |
+|-----|-----|
+| Warmth | Environmental heat |
+| Humidity | Environmental moisture |
+| Barrel Humidity | Internal fermentation humidity |
+| Age | Total aging time |
+
+---
+
+# Example Barrel Setups
+
+### Fermentation Room
+Campfire
+Water Cauldron
+Barrel
+Enclosed Room
+
+Expected environment:
+Warmth: 3–5
+Humidity: 2–4
+---
+
+### Aging Cellar
+Stone Room
+Blue Ice
+Water Cauldron
+Barrel
+Low Light
+Expected environment:
+
+
+Warmth: -1 to 0
+Humidity: 1–2
+
+---
+
+# Pro Tips
+
+- Ferment first, then age
+- Maintain stable environments
+- Avoid overheating fermentation rooms
+- Long aging improves quality slowly
+- Extremely long aging carries spoil risk
+- Premium tobacco often requires both fermentation and aging
+
+---
