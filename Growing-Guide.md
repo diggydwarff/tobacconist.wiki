@@ -1,176 +1,68 @@
-# Tobacconist Mod – Tobacco Growing Guide
+# Growing Tobacco
 
-This guide explains how to **grow tobacco plants and harvest high-quality leaves**.
+## Overview
 
-Growing quality determines the **base quality of the tobacco** before curing, fermentation, or aging.
+Tobacconist has six varieties: Virginia, Burley, Oriental, Dokha, Shade, and Wild. Cultivated crops grow on farmland through stages 0–7. From stage 4 onward the plant occupies a second block above the base. Natural growth requires raw brightness 9 or higher.
 
----
+Harvesting a mature plant creates raw leaves with `GrowthQuality`. Growth quality is limited to 0–70; later curing can raise the finished quality toward 100.
 
-# Understanding Growth Quality
+## Growth-quality calculation
 
-Tobacco quality ranges from **0–100 internally** and is grouped into tiers for display.
+Before the harvest random roll, growth potential is:
 
-| Tier | Internal Quality |
-|-----|-----|
-| Poor | 0–24 |
-| Common | 25–49 |
-| Good | 50–69 |
-| Fine | 70–89 |
-| Premium | 90–97 |
-| Perfect | 98–100 |
+`28 + biome/2 + light*3/5 + temperature*3/5 + harvest*3/4`, clamped to 0–70.
 
-Most harvested tobacco falls between **55–85 quality** depending on growing conditions.
+Harvest then adds a random 0–10 and clamps the result to 0–70. Spectacles report the environmental condition score separately from crop maturity so a young plant is not treated as environmentally poor simply because it is not ready to harvest.
 
-Perfect tobacco is **rare** and requires excellent conditions.
+Harvest timing contributes:
 
----
+- Mature: +8
+- One stage early: -3
+- Earlier than that: -12
 
-# What Affects Growth Quality
+## Light and temperature targets
 
-## Biome
+| Variety | Ideal light | Acceptable light | Ideal temperature | Acceptable temperature |
+| --- | --- | --- | --- | --- |
+| Virginia | 13–15 | 12–15 | 0.80–1.20 | 0.65–1.35 |
+| Burley | 12–15 | 11–15 | 0.60–0.95 | 0.45–1.10 |
+| Oriental | 14–15 | 13–15 | 1.30–2.00 | 1.00–2.00 |
+| Dokha | 14–15 | 13–15 | 1.70–2.00 | 1.30–2.00 |
+| Shade | 9–12 | 8–13 | 0.90–1.20 | 0.75–1.35 |
+| Wild | 11–15 | 9–15 | 0.50–1.50 | 0.20–2.00 |
 
-Each tobacco variety grows best in certain climates.  
-Planting in the correct biome improves growth quality.
+Temperature values are Minecraft biome base-temperature values.
 
-## Temperature
+## Biome preferences
 
-Some tobacco prefers **hot climates**, while others prefer **moderate or shaded environments**.
+- **Virginia:** Plains/Savanna +20; Forest +10; Desert/Badlands -15.
+- **Burley:** Plains/Forest +20; Jungle +10; Desert/Badlands -15.
+- **Oriental:** Desert/Badlands +20; Savanna +10; Jungle/Forest -15.
+- **Dokha:** Desert +20; Badlands +10; Jungle/Forest -15.
+- **Shade:** Jungle +20; Forest +10; Desert/Badlands/Savanna -15.
+- **Wild:** most biomes +10; Desert/Badlands -5.
 
-## Light
+## Finding seeds and Tobacconist trades
 
-Most tobacco prefers **full sunlight**, though some varieties grow better in partial shade.
+**Wild Tobacco** is the natural starting point. Flowering wild tobacco can generate in Forest, Birch Forest, and Dark Forest and can provide wild leaves and Wild Tobacco Seeds. Normal Tobacconist villagers do not sell Wild seeds; a Wandering Trader can occasionally provide Wild seeds or Wild Flowering Tobacco as a backup source.
 
-## Farming Conditions
+Cultivated varieties are obtained most reliably from **Tobacconist villagers**, whose workstation is a Hookah. When a villager takes the profession, its novice seed offers are chosen from the biome where it became a Tobacconist:
 
-- Tobacco must be planted on **Farmland**
-- Consistent growing conditions produce better results
-- Avoid planting varieties in the wrong climate
+| Region | Cultivated seed offers |
+| --- | --- |
+| Plains / default / unknown modded biome | Virginia + Burley |
+| Savanna | Virginia + Oriental |
+| Desert | Dokha + Oriental |
+| Badlands | Oriental + Dokha |
+| Jungle | Shade + Burley |
+| Forest | Burley + Shade |
+| Taiga | Burley + Shade |
+| Snowy | Burley + Virginia |
 
----
+Higher profession levels add a compact progression of practical trades: Apprentices buy raw leaf from the primary regional variety and sell Rolling Paper; Journeymen sell a Clay Smoking Pipe and Tobacco Pouch; Experts sell Bamboo Charcoal and Plain Molasses; Masters sell a Tobacco Box and Tobacconist's Spectacles. A single village is intentionally not expected to supply every cultivated variety, so collecting all seeds rewards visiting different climates.
 
-# Tobacco Varieties
+## Harvesting and automation
 
----
+Breaking a mature tall crop handles the upper/lower halves as one plant so it does not duplicate drops. Create Mechanical Harvesters use the same quality generation and seed/drop rules as normal harvesting.
 
-# Dokha Tobacco
-
-### Best Biome
-- **Desert**
-- **Badlands**
-
-### Ideal Conditions
-- Very hot climates
-- Very dry environments
-- Full sunlight
-
-### Notes
-Dokha thrives in harsh desert climates where other crops struggle.
-
-### Growing Tips
-- Plant in desert biomes
-- Avoid shade
-- Maintain strong sunlight exposure
-
----
-
-# Virginia Tobacco
-
-### Best Biome
-- **Plains**
-- **Savanna**
-- Warm temperate regions
-
-### Ideal Conditions
-- Warm temperatures
-- Good sunlight
-
-### Growing Tips
-- Plant in open fields
-- Avoid cold climates
-- Maintain consistent farmland moisture
-
----
-
-# Burley Tobacco
-
-### Best Biome
-- **Forest**
-- **Plains**
-- Temperate climates
-
-### Ideal Conditions
-- Moderate temperatures
-- Stable climates
-
-### Growing Tips
-- Avoid extreme heat
-- Burley grows well in temperate farmland
-
----
-
-# Oriental Tobacco
-
-### Best Biome
-- **Savanna**
-- **Dry Plains**
-
-### Ideal Conditions
-- Warm climates
-- Strong sunlight
-
-### Growing Tips
-- Plant in open sunny areas
-- Avoid overly wet environments
-
----
-
-# Shade Tobacco
-
-### Best Biome
-- **Forest**
-- **Jungle Edge**
-
-### Ideal Conditions
-- Partial shade
-- Cooler environments
-
-### Growing Tips
-- Grow near trees
-- Avoid direct sunlight
-- Best grown under canopy or shade structures
-
----
-
-# Wild Tobacco
-
-### Best Biome
-- **Any biome**
-
-### Ideal Conditions
-- Extremely tolerant plant
-
-### Growing Tips
-- Easy to grow anywhere
-- Lower average quality
-- Good early-game tobacco source
-
----
-
-# Harvesting
-
-Once fully grown, tobacco plants drop **tobacco leaves**.
-
-The quality of harvested leaves depends on the **growing conditions during the plant's life**.
-
-These leaves must then be **cured before they can be processed**.
-
----
-
-# Growing Tips
-
-- Plant tobacco in its **preferred biome**
-- Maintain **stable lighting conditions**
-- Avoid extreme climates unless the variety prefers them
-- High-quality growth produces better tobacco for later processing
-
----
+Use Tobacconist's Spectacles to inspect light, temperature, biome suitability, maturity, and potential quality in-world.
