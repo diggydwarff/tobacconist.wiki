@@ -1,6 +1,6 @@
 # Tobacconist
 
-**Tobacconist** is a comprehensive tobacco farming, processing, automation, and smoking mod for **Minecraft 1.21.1 NeoForge**. Grow several tobacco varieties, manage crop quality, cure leaves using different historical methods, ferment and age tobacco, create specialized cuts and blends, and turn them into cigarettes, cigars, pipe tobacco, aromatic tobacco, Shisha, and more.
+**Tobacconist** is a comprehensive tobacco farming, processing, automation, and smoking mod for **Minecraft 1.21.1 NeoForge** and **Minecraft 1.20.1 Forge**. Grow several tobacco varieties, manage crop quality, cure leaves using different historical methods, ferment and age tobacco, create specialized cuts and blends, and turn them into cigarettes, cigars, pipe tobacco, aromatic tobacco, Shisha, and more.
 
 The mod is designed to support both **hands-on traditional production** and **large-scale factory automation**. Create integration expands the same production chains with mechanical processing, logistics, monitoring, filtering, packaging, and factory-scale equipment rather than replacing the base systems.
 
