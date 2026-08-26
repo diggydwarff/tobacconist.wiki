@@ -1,6 +1,6 @@
 # Tobacconist
 
-**Tobacconist** is a comprehensive tobacco farming, processing, automation, and smoking mod for **Minecraft 1.21.1 NeoForge** and **Minecraft 1.20.1 Forge**. Grow several tobacco varieties, manage crop quality, cure leaves using different historical methods, ferment and age tobacco, create specialized cuts and blends, and turn them into cigarettes, cigars, pipe tobacco, aromatic tobacco, Shisha, and more.
+**Tobacconist** is a comprehensive tobacco farming, processing, automation, and smoking mod for **Minecraft 1.21.1 NeoForge**. Grow several tobacco varieties, manage crop quality, cure leaves using different historical methods, ferment and age tobacco, create specialized cuts and blends, and turn them into cigarettes, cigars, pipe tobacco, aromatic tobacco, Shisha, and more.
 
 The mod is designed to support both **hands-on traditional production** and **large-scale factory automation**. Create integration expands the same production chains with mechanical processing, logistics, monitoring, filtering, packaging, and factory-scale equipment rather than replacing the base systems.
 
@@ -22,15 +22,15 @@ The **Tobacconist's Manual** included in-game provides a compact guide while pla
 
 ### Farming & Processing
 
-- [Growing Tobacco](https://github.com/diggydwarff/tobacconist/wiki/Growing)
-- [Curing Tobacco](https://github.com/diggydwarff/tobacconist/wiki/Curing)
+- [Growing Tobacco](https://github.com/diggydwarff/tobacconist/wiki/Growing-Tobacco)
+- [Curing & Drying](https://github.com/diggydwarff/tobacconist/wiki/Curing-&-Drying)
 - [Fermenting & Aging](https://github.com/diggydwarff/tobacconist/wiki/Fermenting-&-Aging)
 - [Cutting & Finished Products](https://github.com/diggydwarff/tobacconist/wiki/Cutting-&-Finished-Products)
-- [Blending, Flavoring & Shisha](https://github.com/diggydwarff/tobacconist/wiki/Blending,-Flavoring-&-Shisha)
+- [Blending, Flavoring, and Shisha](https://github.com/diggydwarff/tobacconist/wiki/Blending,-Flavoring,-and-Shisha)
 
 ### Smoking & Storage
 
-- [Smoking, Pipes & Hookahs](https://github.com/diggydwarff/tobacconist/wiki/Smoking,-Pipes-&-Hookahs)
+- [Smoking & Hookahs](https://github.com/diggydwarff/tobacconist/wiki/Smoking-&-Hookahs)
 - [Storage & Packaging](https://github.com/diggydwarff/tobacconist/wiki/Storage-&-Packaging)
 
 ### Automation & Factory Systems
@@ -41,6 +41,7 @@ The **Tobacconist's Manual** included in-game provides a compact guide while pla
 
 ### Configuration & Technical Reference
 
+- [Tobacconist Documentation](https://github.com/diggydwarff/tobacconist/wiki/Tobacconist-Documentation)
 - [Configuration & Debug Tools](https://github.com/diggydwarff/tobacconist/wiki/Configuration-&-Debug-Tools)
 
 ---
