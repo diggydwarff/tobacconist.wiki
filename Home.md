@@ -1,66 +1,59 @@
 # Tobacconist
 
-**Tobacconist** is a comprehensive tobacco farming, processing, automation, and smoking mod for **Minecraft 1.21.1 NeoForge**. Grow several tobacco varieties, manage crop quality, cure leaves using different historical methods, ferment and age tobacco, create specialized cuts and blends, and turn them into cigarettes, cigars, pipe tobacco, aromatic tobacco, Shisha, and more.
+**Tobacconist** is a comprehensive tobacco farming, processing, automation, and smoking mod for **Minecraft 1.21.1 NeoForge**. Grow multiple tobacco varieties, manage crop quality, cure leaves using traditional methods, ferment and age tobacco, create specialized cuts and blends, and turn them into cigarettes, cigars, pipe tobacco, aromatic tobacco, Shisha, and more.
 
-The mod is designed to support both **hands-on traditional production** and **large-scale factory automation**. Create integration expands the same production chains with mechanical processing, logistics, monitoring, filtering, packaging, and factory-scale equipment rather than replacing the base systems.
+The mod supports both **hands-on traditional production** and **large-scale factory automation**. With Create installed, the same production chains can be expanded with mechanical processing, logistics, filtering, packaging, monitoring, and factory-scale equipment rather than replaced by separate duplicate systems.
 
 ---
 
 ## Getting Started
 
-A typical tobacco production chain looks like this:
+A typical production chain is:
 
-**Seeds → Growing → Curing → Fermenting/Aging → Cutting → Blending/Flavoring → Finished Product → Smoking or Storage**
+**Seeds → Growing → Curing → Fermentation/Aging → Cutting → Blending/Flavoring → Finished Product → Smoking or Storage**
 
-Different tobacco varieties, growing conditions, curing methods, quality grades, age, cuts, and blends all affect what you can produce and how the final tobacco is represented.
+The **Tobacconist's Manual** provides an in-game introduction, while the wiki pages below cover the systems in greater detail.
 
-The **Tobacconist's Manual** included in-game provides a compact guide while playing. The wiki pages below contain the more detailed mechanics, automation rules, and technical information.
+### Core Progression
 
----
+- [[Growing Guide]] — tobacco varieties, seeds, crops, growing conditions, and Tobacconist villagers
+- [[Curing Guide]] — Air, Sun, Fire, and Flue curing; Drying Racks and Hanging Tobacco Bunches
+- [[Fermentation & Aging Guide]] — Tobacco Barrel fermentation, aging, capacity, and automation behavior
+- [[Smokeables & Cutting Tobacco]] — Rough, Ribbon, Shag, and Flake cuts plus cigarettes, cigars, pipes, and other finished tobacco
+- [[Blending, Flavoring, & Shisha]] — blends, molasses, flavoring essences, aromatic tobacco, and Shisha production
+- [[Guide to Smoking]] — pipes, cigarettes, cigars, Kiseru, Hookahs, water use, and smoking mechanics
+- [[Misc Storage & Packing]] — Tobacco Pouches, boxes, crates, packaging, labels, and storage systems
+- [[Crafting Recipes]] — general crafting reference
 
-## Gameplay Guides
+### Quality & Factory Systems
 
-### Farming & Processing
+- [[Quality & Metadata Guide]] — tobacco variety, cure, quality, age, fermentation, cut, flavor, blend, and other persistent metadata
+- [[Grading, Mixing, & Homogenization]] — quality grading, batch homogenization, Factory Gauge behavior, and factory consistency
+- [[Automation & Create]] — Create processing, logistics, Industrial Drying Racks, Mechanical Arms, Funnels, Chutes, Packagers, Stock Links, Display Links, Production Monitor, and other automation
 
-- [Growing Tobacco](https://github.com/diggydwarff/tobacconist/wiki/Growing-Tobacco)
-- [Curing & Drying](https://github.com/diggydwarff/tobacconist/wiki/Curing-&-Drying)
-- [Fermenting & Aging](https://github.com/diggydwarff/tobacconist/wiki/Fermenting-&-Aging)
-- [Cutting & Finished Products](https://github.com/diggydwarff/tobacconist/wiki/Cutting-&-Finished-Products)
-- [Blending, Flavoring, and Shisha](https://github.com/diggydwarff/tobacconist/wiki/Blending,-Flavoring,-and-Shisha)
+### Configuration & Troubleshooting
 
-### Smoking & Storage
-
-- [Smoking & Hookahs](https://github.com/diggydwarff/tobacconist/wiki/Smoking-&-Hookahs)
-- [Storage & Packaging](https://github.com/diggydwarff/tobacconist/wiki/Storage-&-Packaging)
-
-### Automation & Factory Systems
-
-- [Automation & Create](https://github.com/diggydwarff/tobacconist/wiki/Automation-&-Create)
-- [Homogenization & Quality Grading](https://github.com/diggydwarff/tobacconist/wiki/Homogenization-&-Quality-Grading)
-- [Quality & Metadata](https://github.com/diggydwarff/tobacconist/wiki/Quality-&-Metadata)
-
-### Configuration & Technical Reference
-
-- [Tobacconist Documentation](https://github.com/diggydwarff/tobacconist/wiki/Tobacconist-Documentation)
-- [Configuration & Debug Tools](https://github.com/diggydwarff/tobacconist/wiki/Configuration-&-Debug-Tools)
+- [[Configuration Settings & General Debugging]] — server/client configuration, debug commands, testing utilities, and troubleshooting reference
 
 ---
 
-## Major Systems
+## Major Features
 
 Tobacconist includes:
 
-- Multiple tobacco varieties with different growing preferences
+- Multiple tobacco varieties with distinct growing preferences and regional seed availability
 - Crop and finished-product quality systems
 - **Air, Sun, Fire, and Flue curing**
-- Fermentation and aging in Tobacco Barrels
+- One-block wooden Drying Racks, Hanging Tobacco Bunches, and automation-focused Industrial Drying Racks
+- Fermentation and aging in **64-leaf Tobacco Barrels**
 - **Rough, Ribbon, Shag, and Flake** tobacco cuts
-- Cigarettes, cigars, pipes, Kiseru, Hookahs, Shisha, aromatic tobacco, and blends
-- Tobacco Pouches, crates, boxes, barrels, racks, and packaging systems
-- Tobacconist villagers and regional seed availability
-- Tobacconist's Spectacles for inspecting crops and processing data
-- Advancements covering the major progression paths
-- Full in-game Patchouli manual
+- Cigarettes, cigars, smoking pipes, Kiseru, Hookahs, Shisha, aromatic tobacco, and custom blends
+- A large collection of decorative and functional Hookahs, including dyeable, metal, gemstone, oxidizing copper, Netherite, and other variants
+- Tobacco Pouches, storage boxes, crates, labels, and packaging systems
+- Tobacconist villagers and regional seed trades
+- Tobacconist's Spectacles for inspecting crop, curing, processing, and Production Monitor information
+- Advancements covering farming, processing, smoking, equipment, and Hookah collecting
+- A full in-game Patchouli manual
 - JEI recipe and processing integration
 - Extensive Create automation and logistics support
 
@@ -68,11 +61,13 @@ Tobacconist includes:
 
 ## Create Integration
 
-When **Create 6** is installed, Tobacconist gains factory-scale automation while preserving its normal manual progression.
+When **Create 6** is installed, Tobacconist gains factory-scale automation while keeping the normal manual progression fully usable.
 
-Create integration includes mechanical harvesting and processing, Mechanical Arms, Funnels, Chutes, Belts, Depots, Packagers, Stock Links, Display Links, fan-assisted curing, automated blending and flavoring, filter/attribute support, quality homogenization, factory grading, Industrial Drying Racks, and the **Production Monitor** for live throughput tracking.
+Create integration includes mechanical harvesting and processing, Mechanical Arms, Funnels, Chutes, Belts, Depots, Packagers, Stock Links, Display Links, fan-assisted curing, automated blending and flavoring, Filter/Attribute Filter support, quality homogenization, factory grading, Industrial Drying Racks, and the **Production Monitor** for live throughput tracking.
 
-See the full guide: **[Automation & Create](https://github.com/diggydwarff/tobacconist/wiki/Automation-&-Create)**.
+The Production Monitor can count **Items, 64-item Stack equivalents, or Transfers**, apply normal/Create filters, expose redstone and comparator output, report through Display Links and Create Goggles, and display its filter externally in a Create-style value-box target.
+
+See [[Automation & Create]] for the complete automation reference.
 
 ---
 
@@ -80,9 +75,9 @@ See the full guide: **[Automation & Create](https://github.com/diggydwarff/tobac
 
 Tobacconist supports or integrates with:
 
-- **Create 6** — automation, processing, logistics, Display Links, Ponder, factory systems
-- **JEI** — recipe and processing information
-- **Patchouli** — Tobacconist's Manual
+- **Create 6** — automation, processing, logistics, Display Links, Ponder, filtering, and factory systems
+- **JEI** — recipes and processing information
+- **Patchouli** — the in-game Tobacconist's Manual
 - **Curios API** — mouth-slot smoking and wearable support
 - **Farmer's Delight**
 - **Farmer's Respite**
@@ -95,22 +90,21 @@ Tobacconist supports or integrates with:
 - **Coffee Delight**
 - **Create Confectionery**
 
-Additional food and farming mods may work automatically through compatible shared ingredient tags.
+Additional food and farming mods may work automatically through compatible shared **`c:`** and legacy **`forge:`** ingredient tags.
 
 ---
 
-## For Pack Makers, Server Owners & Contributors
+## Useful Pages for Factory Building & Testing
 
-The wiki documents the gameplay-facing behavior of the current mod. Some systems—especially quality metadata, automation filtering, curing conditions, and factory logistics—have more detailed rules than can comfortably fit inside the in-game manual.
+For large automated factories or troubleshooting, these are the most useful references:
 
-When debugging or building large automated factories, the following pages are especially useful:
-
-- [Automation & Create](https://github.com/diggydwarff/tobacconist/wiki/Automation-&-Create)
-- [Quality & Metadata](https://github.com/diggydwarff/tobacconist/wiki/Quality-&-Metadata)
-- [Configuration & Debug Tools](https://github.com/diggydwarff/tobacconist/wiki/Configuration-&-Debug-Tools)
+- [[Automation & Create]]
+- [[Grading, Mixing, & Homogenization]]
+- [[Quality & Metadata Guide]]
+- [[Configuration Settings & General Debugging]]
 
 ---
 
-## About the Wiki
+## About This Wiki
 
-The wiki is intended to reflect the **current implementation** of Tobacconist rather than older design notes. If something in-game behaves differently from the documentation, please report it so the guide can be kept synchronized with the mod.
+The wiki is intended to describe the **current implementation** of Tobacconist rather than old design notes. If something behaves differently in-game, please report it so the documentation can be kept synchronized with the mod.
