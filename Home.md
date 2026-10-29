@@ -18,6 +18,7 @@ The **Tobacconist's Manual** provides an in-game introduction, while the wiki pa
 
 - [[Growing Guide]] — tobacco varieties, seeds, crops, growing conditions, and Tobacconist villagers
 - [[Curing Guide]] — Air, Sun, Fire, and Flue curing; Drying Racks and Hanging Tobacco Bunches
+- [[Specialty Tobacco Processing]] — Specialty tobacco styles through secondary curing, smoke finishing, pressing, and barrel processing
 - [[Fermentation & Aging Guide]] — Tobacco Barrel fermentation, aging, capacity, and automation behavior
 - [[Smokeables & Cutting Tobacco]] — Rough, Ribbon, Shag, and Flake cuts plus cigarettes, cigars, pipes, and other finished tobacco
 - [[Blending, Flavoring, & Shisha]] — blends, molasses, flavoring essences, aromatic tobacco, and Shisha production
